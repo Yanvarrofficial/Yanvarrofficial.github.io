@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.leopulse.app",
+    "sha256_cert_fingerprints": ["BD:8C:B8:A3:64:D2:79:72:CA:C8:3B:A0:0E:5C:48:66:DA:DF:6A:F5:B0:74:0F:A3:AB:2F:61:CA:50:BB:CF:B0"]
+  }
+}]
